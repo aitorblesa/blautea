@@ -112,7 +112,7 @@
     "members": [
       {
         "name": "Maria Duffo",
-        "role": "General health psychologist",
+        "role": "General health psychologist · Reg. no. 23763",
         "quote": "Specialized in autism diagnosis and intervention from childhood to adolescence. Experienced in emotional support, anxiety management, behavior difficulties, and attention and hyperactivity challenges.",
         "experience": [
           "Hospital Sant Joan de Déu Barcelona (early stimulation, acute hospitalization, and high-specialization autism unit).",
@@ -125,15 +125,15 @@
       },
       {
         "name": "Beatriz Daudén",
-        "role": "General health psychologist",
+        "role": "General health psychologist · Reg. no. 26205",
         "quote": "Specialized in early autism care, including both diagnosis and intervention following the ESDM model, as well as active support for families. Trained in PECS implementation.",
         "experience": [
           "TEA CARE Mas Casadevall Program (Hospital Sant Joan de Déu Barcelona).",
           "Early evaluation and diagnosis of children with ASD warning signs or neurodevelopmental difficulties.",
           "Therapeutic intervention following ESDM and P-ESDM."
         ],
-        "certificateLinkLabel": "Certified ESDM therapist",
-        "certificateSuffix": "and trained in P-ESDM.",
+        "certificateLinkLabel": "Certified ESDM therapist and certified in P-ESDM.",
+        "certificateSuffix": "",
         "imageAlt": "Beatriz Daudén"
       }
     ]

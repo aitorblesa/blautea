@@ -117,7 +117,7 @@
     "members": [
       {
         "name": "Maria Duffo",
-        "role": "Psicòloga general sanitària",
+        "role": "Psicòloga general sanitària · Col. 23763",
         "quote": "Especialitzada en el diagnòstic i la intervenció de l'autisme, de la infància a l'adolescència. Amb experiència en l'acompanyament emocional, la gestió de l'ansietat, els problemes de comportament i les dificultats d'atenció i hiperactivitat.",
         "experience": [
           "Hospital Sant Joan de Déu de Barcelona (estimulació precoç, hospitalització d'aguts i unitat d'alta especialització d'autisme).",
@@ -130,15 +130,15 @@
       },
       {
         "name": "Beatriz Daudén",
-        "role": "Psicòloga general sanitària",
+        "role": "Psicòloga general sanitària · Col. 26205",
         "quote": "Especialitzada en l'atenció primerenca de l'autisme, tant en el diagnòstic com en la intervenció seguint el Model ESDM i en l'acompanyament actiu a les famílies. Amb formació en la implementació del sistema PECS.",
         "experience": [
           "Programa TEA CARE Mas Casadevall (Hospital Sant Joan de Déu de Barcelona).",
           "Avaluació i diagnòstic primerenc d'infants amb senyals d'alarma de TEA o dificultats del neurodesenvolupament.",
           "Intervenció terapèutica seguint el Model ESDM i P-ESDM."
         ],
-        "certificateLinkLabel": "Terapeuta certificada en el Model ESDM",
-        "certificateSuffix": "i formada en el P-ESDM.",
+        "certificateLinkLabel": "Terapeuta certificada en el Model ESDM i certificada en el P-ESDM.",
+        "certificateSuffix": "",
         "imageAlt": "Beatriz Daudén"
       }
     ]
